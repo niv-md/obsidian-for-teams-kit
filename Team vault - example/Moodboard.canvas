@@ -1,0 +1,43 @@
+{
+  "nodes": [
+    {
+      "id": "n1",
+      "type": "text",
+      "text": "Harbor Caf\u00e9: warm, simple, by the water",
+      "x": 0,
+      "y": 0,
+      "width": 320,
+      "height": 80
+    },
+    {
+      "id": "n2",
+      "type": "file",
+      "file": "Clients/Harbor Caf\u00e9.md",
+      "x": 0,
+      "y": 140,
+      "width": 320,
+      "height": 120
+    },
+    {
+      "id": "n3",
+      "type": "text",
+      "text": "Colours: sea blue, sand, white",
+      "x": 380,
+      "y": 0,
+      "width": 280,
+      "height": 80
+    }
+  ],
+  "edges": [
+    {
+      "id": "e1",
+      "fromNode": "n1",
+      "toNode": "n2"
+    },
+    {
+      "id": "e2",
+      "fromNode": "n1",
+      "toNode": "n3"
+    }
+  ]
+}
