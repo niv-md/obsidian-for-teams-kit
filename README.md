@@ -19,6 +19,11 @@ Everything a small team needs to move one Obsidian vault into a shared Niv Space
 
 Goes with the Niv Academy guide "Obsidian for teams: write in one vault together, live".
 
+```niv:button
+label: Obsidian for teams: write in one vault together, live
+link: [[Obsidian for teams]]
+```
+
 ## What's inside
 
 | Note or folder | Use it |
